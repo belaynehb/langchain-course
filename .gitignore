@@ -1,0 +1,54 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv
+.env
+env/
+venv/
+ENV/
+
+# Development and testing
+.coverage
+.cache/
+.pytest_cache/
+htmlcov/
+nosetests.xml
+coverage.xml
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Editor and IDE files
+# Visual Studio Code
+.vscode/
+# PyCharm
+.idea/
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Miscellaneous
+*.log
+*.sqlite3
+*.mo
+*.pot
+.DS_Store
